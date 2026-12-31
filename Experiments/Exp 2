@@ -1,0 +1,52 @@
+user
+$ 
+echo "===== LESS COMMAND ====="
+user
+$ 
+printf "Welcome to Kali Linux\nLine 2\nLine 3\nLine 4\nLine 5\nLine 6\nLine 7\nLine 8\nLine 9\nLine 10\nLine 11\nLine 12\n" > sample.txt
+user
+$ 
+less sample.txt
+user
+$ 
+user
+$ 
+echo "===== MORE COMMAND ====="
+user
+$ 
+more sample.txt
+user
+$ 
+user
+$ 
+echo "===== VI COMMAND ====="
+user
+$ 
+user
+$ 
+cat > myfile.txt << 'EOF'
+user
+$ 
+Welcome to Kali Linux.
+user
+$ 
+This is my first Linux practical.
+user
+$ 
+I am learning vi editor.
+user
+$ 
+EOF
+user
+$ 
+user
+$ 
+echo "===== VI FILE OUTPUT ====="
+user
+$ 
+cat myfile.txt
+user
+$ 
+user
+$ 
+echo "===== LAB COMPLETED ====="
