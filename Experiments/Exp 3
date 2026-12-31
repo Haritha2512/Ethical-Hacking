@@ -1,0 +1,62 @@
+user
+$ 
+echo "===== TREE COMMAND ====="
+user
+$ 
+user
+$ 
+mkdir -p lab/notes lab/projects
+user
+$ 
+touch lab/file1.txt
+user
+$ 
+touch lab/file2.txt
+user
+$ 
+touch lab/notes/note1.txt
+user
+$ 
+touch lab/projects/project1.txt
+user
+$ 
+user
+$ 
+tree lab
+user
+$ 
+user
+$ 
+echo ""
+user
+$ 
+echo "===== HEAD COMMAND ====="
+user
+$ 
+user
+$ 
+seq 1 20 > numbers.txt
+user
+$ 
+head -n 10 numbers.txt
+user
+$ 
+user
+$ 
+echo ""
+user
+$ 
+echo "===== TAIL COMMAND ====="
+user
+$ 
+user
+$ 
+tail -n 10 numbers.txt
+user
+$ 
+user
+$ 
+echo ""
+user
+$ 
+echo "===== LAB COMPLETED ====="
