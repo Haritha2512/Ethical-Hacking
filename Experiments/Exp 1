@@ -1,0 +1,49 @@
+user
+$ 
+mkdir -p lab_demo
+user
+$ 
+touch lab_demo/file1.txt
+user
+$ 
+echo "Before deletion:"
+user
+$ 
+ls lab_demo
+user
+$ 
+rm lab_demo/file1.txt
+user
+$ 
+echo "After deletion:"
+user
+$ 
+ls lab_demo
+Before deletion:
+file1.txt
+After deletion:
+user
+$ 
+users
+user
+$ 
+mkdir -p lab_demo/notes
+user
+$ 
+mkdir -p lab_demo/projects
+user
+$ 
+touch lab_demo/file1.txt
+user
+$ 
+touch lab_demo/notes/note1.txt
+user
+$ 
+tree lab_demo
+lab_demo
+├── file1.txt
+├── notes
+│   └── note1.txt
+└── projects
+
+3 directories, 2 files
