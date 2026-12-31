@@ -1,0 +1,29 @@
+echo "===== UPTIME COMMAND ====="
+uptime
+
+echo ""
+echo "===== DATE COMMAND ====="
+date
+
+echo ""
+echo "===== MV COMMAND ====="
+
+mkdir -p linux_lab
+
+echo "Welcome to Kali Linux." > linux_lab/file1.txt
+
+echo "Before moving the file:"
+ls linux_lab
+
+mv linux_lab/file1.txt linux_lab/file2.txt
+
+echo ""
+echo "After moving (renaming) the file:"
+ls linux_lab
+
+echo ""
+echo "Contents of the renamed file:"
+cat linux_lab/file2.txt
+
+echo ""
+echo "===== LAB COMPLETED ====="
